@@ -1,0 +1,38 @@
+table Stores
+	lineageTag: ee53a1c8-e6ea-5d12-9d3f-bbebfc033d32
+
+	column StoreID
+		dataType: int64
+		isKey
+		lineageTag: e8d9aa25-989b-5d34-b7dd-86351eab64ca
+		summarizeBy: none
+		sourceColumn: StoreID
+
+	column StoreName
+		dataType: string
+		lineageTag: c89e309a-bf30-5e5b-bae0-0b8fd45f646e
+		summarizeBy: none
+		sourceColumn: StoreName
+
+	column Channel
+		dataType: string
+		lineageTag: 0b09d257-23c7-58a0-a669-ad34b92a3a36
+		summarizeBy: none
+		sourceColumn: Channel
+
+	column StoreCity
+		dataType: string
+		lineageTag: 0def4981-3140-5f90-ad36-eb36389aabac
+		summarizeBy: none
+		sourceColumn: StoreCity
+
+	partition Stores = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "stores.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"StoreID", Int64.Type}, {"StoreName", type text}, {"Channel", type text}, {"StoreCity", type text}}, "en-US")
+				in
+				    Typed

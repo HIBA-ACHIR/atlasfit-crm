@@ -1,0 +1,130 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "marketing_07",
+  "position": {
+    "x": 20,
+    "y": 200,
+    "z": 7000,
+    "width": 1240,
+    "height": 250,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Campaigns"
+                    }
+                  },
+                  "Property": "CampaignName"
+                }
+              },
+              "queryRef": "Campaigns.CampaignName",
+              "nativeQueryRef": "CampaignName"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Campaigns"
+                    }
+                  },
+                  "Property": "CampaignChannel"
+                }
+              },
+              "queryRef": "Campaigns.CampaignChannel",
+              "nativeQueryRef": "CampaignChannel"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Campaigns"
+                    }
+                  },
+                  "Property": "Campaign Budget"
+                }
+              },
+              "queryRef": "Campaigns.Campaign Budget",
+              "nativeQueryRef": "Campaign Budget"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Campaigns"
+                    }
+                  },
+                  "Property": "Response Rate %"
+                }
+              },
+              "queryRef": "Campaigns.Response Rate %",
+              "nativeQueryRef": "Response Rate %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Campaigns"
+                    }
+                  },
+                  "Property": "Campaign Sales"
+                }
+              },
+              "queryRef": "Campaigns.Campaign Sales",
+              "nativeQueryRef": "Campaign Sales"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Campaigns"
+                    }
+                  },
+                  "Property": "Campaign ROI %"
+                }
+              },
+              "queryRef": "Campaigns.Campaign ROI %",
+              "nativeQueryRef": "Campaign ROI %"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Campaign performance (all time)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

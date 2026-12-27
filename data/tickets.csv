@@ -1,0 +1,651 @@
+TicketID,CustomerID,OpenedDate,TicketType,Status,ResolutionDays,Satisfaction
+1,284,2026-10-03,Size exchange,Closed,6,3
+2,100,2025-11-16,Size exchange,Closed,6,3
+3,53,2025-09-03,Size exchange,Closed,4,3
+4,258,2025-12-22,Size exchange,Closed,6,3
+5,8,2026-04-21,Delivery delay,Closed,1,5
+6,256,2025-02-08,Quality issue,Closed,2,4
+7,763,2025-11-23,Delivery delay,Closed,3,4
+8,248,2026-10-21,Quality issue,Closed,5,4
+9,784,2025-02-26,Delivery delay,Closed,5,4
+10,28,2026-03-05,Product question,Closed,9,2
+11,193,2025-09-30,Refund,Closed,2,5
+12,248,2026-06-16,Product question,Closed,5,4
+13,515,2026-06-09,Size exchange,Closed,2,5
+14,185,2026-05-03,Size exchange,Closed,4,3
+15,573,2026-08-12,Size exchange,Closed,4,4
+16,679,2025-10-15,Product question,Closed,6,3
+17,467,2026-06-23,Refund,Closed,7,2
+18,771,2025-04-18,Delivery delay,Closed,5,3
+19,155,2026-02-03,Size exchange,Closed,8,2
+20,35,2026-08-20,Size exchange,Closed,8,3
+21,563,2026-12-14,Size exchange,Closed,4,4
+22,250,2025-01-23,Delivery delay,Closed,3,4
+23,508,2026-12-08,Quality issue,Open,,
+24,31,2025-08-23,Delivery delay,Closed,9,2
+25,704,2025-05-11,Refund,Closed,8,2
+26,323,2026-10-02,Delivery delay,Closed,6,3
+27,134,2025-03-18,Product question,Closed,3,5
+28,512,2026-08-22,Delivery delay,Closed,4,4
+29,565,2025-09-14,Refund,Closed,4,3
+30,739,2026-02-12,Refund,Closed,6,3
+31,676,2025-07-15,Delivery delay,Closed,3,3
+32,516,2026-10-18,Size exchange,Closed,8,1
+33,134,2025-02-08,Size exchange,Closed,6,3
+34,739,2026-11-30,Size exchange,Closed,3,4
+35,323,2026-03-20,Product question,Closed,7,2
+36,78,2026-10-08,Size exchange,Closed,3,4
+37,523,2026-01-07,Size exchange,Closed,8,2
+38,503,2026-04-10,Quality issue,Closed,4,3
+39,268,2026-04-03,Size exchange,Closed,3,3
+40,88,2026-09-30,Delivery delay,Closed,5,3
+41,514,2026-01-10,Delivery delay,Closed,8,3
+42,750,2025-10-23,Size exchange,Closed,4,4
+43,796,2026-12-21,Delivery delay,Open,,
+44,763,2025-05-20,Quality issue,Closed,7,2
+45,542,2025-12-05,Refund,Closed,4,3
+46,407,2025-08-01,Quality issue,Closed,6,3
+47,346,2025-06-09,Refund,Closed,6,3
+48,178,2025-06-21,Refund,Closed,3,4
+49,193,2026-11-14,Refund,Closed,9,2
+50,330,2026-08-25,Quality issue,Closed,3,5
+51,244,2026-03-22,Delivery delay,Closed,2,4
+52,148,2026-11-09,Delivery delay,Closed,7,2
+53,356,2025-08-21,Size exchange,Closed,3,3
+54,7,2025-09-27,Quality issue,Closed,8,3
+55,233,2025-05-11,Size exchange,Closed,2,4
+56,624,2025-08-05,Delivery delay,Closed,3,3
+57,392,2025-08-01,Size exchange,Closed,4,4
+58,324,2026-06-28,Quality issue,Closed,7,3
+59,674,2025-07-06,Delivery delay,Closed,7,2
+60,138,2025-10-09,Size exchange,Closed,5,3
+61,168,2026-04-09,Quality issue,Closed,1,5
+62,171,2026-06-11,Size exchange,Closed,8,2
+63,542,2025-03-13,Size exchange,Closed,4,4
+64,503,2026-11-13,Quality issue,Closed,2,4
+65,578,2025-06-24,Refund,Closed,6,3
+66,38,2026-06-27,Quality issue,Closed,2,4
+67,318,2026-12-14,Delivery delay,Closed,7,2
+68,375,2025-04-08,Product question,Closed,9,2
+69,72,2025-03-19,Size exchange,Closed,2,5
+70,406,2025-07-22,Refund,Closed,8,2
+71,362,2026-02-04,Refund,Closed,7,3
+72,35,2026-08-24,Product question,Closed,1,5
+73,188,2026-02-03,Quality issue,Closed,5,3
+74,267,2025-01-28,Refund,Closed,3,4
+75,90,2025-02-19,Quality issue,Closed,2,4
+76,154,2025-05-29,Product question,Closed,1,5
+77,730,2025-08-11,Product question,Closed,3,4
+78,764,2026-10-10,Product question,Closed,7,2
+79,438,2025-07-28,Product question,Closed,8,2
+80,776,2025-10-07,Size exchange,Closed,7,2
+81,110,2026-04-09,Size exchange,Closed,8,2
+82,676,2025-05-21,Size exchange,Closed,8,2
+83,148,2025-07-04,Size exchange,Closed,9,1
+84,676,2025-10-21,Size exchange,Closed,9,1
+85,548,2026-09-28,Delivery delay,Closed,2,4
+86,586,2026-11-03,Product question,Closed,9,2
+87,725,2026-10-30,Refund,Closed,8,2
+88,739,2025-02-04,Delivery delay,Closed,9,2
+89,621,2026-01-01,Quality issue,Closed,2,5
+90,62,2025-06-18,Size exchange,Closed,2,4
+91,235,2026-01-23,Size exchange,Closed,3,4
+92,583,2025-09-26,Size exchange,Closed,9,1
+93,29,2026-06-18,Product question,Closed,3,4
+94,624,2025-04-09,Refund,Closed,7,2
+95,29,2026-08-18,Delivery delay,Closed,2,4
+96,199,2026-10-07,Size exchange,Closed,7,2
+97,535,2026-10-10,Refund,Closed,6,4
+98,141,2026-09-21,Size exchange,Closed,4,4
+99,104,2025-11-19,Size exchange,Closed,3,3
+100,392,2026-02-02,Quality issue,Closed,5,2
+101,228,2026-12-03,Quality issue,Closed,3,4
+102,134,2025-03-18,Size exchange,Closed,7,3
+103,209,2026-12-01,Delivery delay,Closed,8,2
+104,81,2026-03-05,Size exchange,Closed,4,4
+105,341,2026-12-26,Delivery delay,Open,,
+106,214,2026-10-28,Quality issue,Closed,8,1
+107,730,2026-11-22,Product question,Closed,5,3
+108,508,2026-09-27,Refund,Closed,3,4
+109,457,2026-03-30,Product question,Closed,6,3
+110,212,2025-07-15,Product question,Closed,8,3
+111,552,2025-06-24,Size exchange,Closed,8,2
+112,323,2026-03-10,Refund,Closed,2,5
+113,735,2025-12-03,Delivery delay,Closed,8,2
+114,301,2026-11-05,Size exchange,Closed,1,4
+115,275,2025-02-19,Product question,Closed,8,2
+116,568,2025-09-01,Product question,Closed,1,4
+117,369,2025-04-17,Size exchange,Closed,4,4
+118,760,2025-11-25,Size exchange,Closed,3,3
+119,346,2025-04-21,Size exchange,Closed,6,3
+120,31,2025-09-29,Size exchange,Closed,5,3
+121,624,2025-07-27,Product question,Closed,7,2
+122,372,2025-10-31,Size exchange,Closed,1,4
+123,425,2026-10-16,Product question,Closed,1,5
+124,417,2025-09-07,Size exchange,Closed,4,4
+125,1,2025-07-26,Size exchange,Closed,6,2
+126,572,2026-10-04,Size exchange,Closed,8,3
+127,125,2026-07-22,Delivery delay,Closed,9,1
+128,72,2025-09-26,Refund,Closed,6,2
+129,369,2026-05-05,Quality issue,Closed,3,4
+130,559,2026-12-09,Product question,Closed,6,3
+131,479,2025-05-07,Size exchange,Closed,4,4
+132,548,2026-07-19,Size exchange,Closed,4,4
+133,428,2026-08-22,Size exchange,Closed,4,4
+134,268,2026-06-13,Delivery delay,Closed,6,4
+135,764,2026-07-19,Quality issue,Closed,8,1
+136,542,2026-03-05,Delivery delay,Closed,1,5
+137,586,2026-04-26,Quality issue,Closed,9,1
+138,274,2025-06-08,Size exchange,Closed,8,2
+139,342,2026-10-17,Size exchange,Closed,1,5
+140,623,2025-10-05,Size exchange,Closed,7,2
+141,725,2026-10-10,Product question,Closed,1,5
+142,717,2025-10-31,Quality issue,Closed,9,2
+143,676,2026-06-19,Delivery delay,Closed,1,4
+144,289,2025-09-30,Size exchange,Closed,8,3
+145,637,2026-01-13,Quality issue,Closed,1,4
+146,792,2026-08-06,Delivery delay,Closed,8,2
+147,475,2025-09-20,Quality issue,Closed,6,2
+148,685,2026-06-19,Size exchange,Closed,3,5
+149,540,2025-12-24,Delivery delay,Closed,1,4
+150,517,2026-06-04,Product question,Closed,8,2
+151,377,2025-09-24,Size exchange,Closed,1,4
+152,295,2026-07-25,Size exchange,Closed,4,3
+153,148,2025-08-10,Quality issue,Closed,5,3
+154,83,2025-07-02,Refund,Closed,5,4
+155,732,2025-07-31,Refund,Closed,1,4
+156,277,2025-03-24,Product question,Closed,9,3
+157,722,2025-09-08,Delivery delay,Closed,3,4
+158,342,2026-10-08,Size exchange,Closed,4,3
+159,469,2025-01-26,Delivery delay,Closed,4,3
+160,645,2025-07-20,Product question,Closed,2,5
+161,512,2026-12-02,Quality issue,Closed,7,2
+162,212,2026-11-25,Product question,Closed,4,3
+163,788,2025-03-05,Size exchange,Closed,5,3
+164,435,2026-06-20,Size exchange,Closed,4,4
+165,41,2026-06-16,Size exchange,Closed,3,3
+166,796,2026-10-23,Delivery delay,Closed,3,4
+167,213,2026-12-13,Refund,Closed,2,4
+168,467,2026-07-08,Size exchange,Closed,4,4
+169,91,2025-10-17,Refund,Closed,7,3
+170,5,2026-04-04,Size exchange,Closed,8,2
+171,538,2026-09-06,Size exchange,Closed,7,3
+172,56,2025-04-11,Refund,Closed,5,3
+173,771,2026-03-05,Size exchange,Closed,4,4
+174,362,2025-05-03,Product question,Closed,2,5
+175,174,2025-11-17,Size exchange,Closed,1,5
+176,383,2026-06-21,Product question,Closed,3,3
+177,268,2026-03-13,Size exchange,Closed,3,3
+178,558,2025-11-08,Size exchange,Closed,8,1
+179,617,2025-08-10,Size exchange,Closed,1,4
+180,413,2025-10-31,Delivery delay,Closed,1,5
+181,192,2025-01-14,Size exchange,Closed,1,5
+182,16,2026-11-03,Delivery delay,Closed,5,3
+183,225,2026-11-10,Delivery delay,Closed,2,4
+184,656,2025-12-30,Quality issue,Closed,3,4
+185,763,2025-05-13,Size exchange,Closed,7,3
+186,18,2026-05-19,Size exchange,Closed,7,3
+187,71,2025-05-31,Quality issue,Closed,3,4
+188,589,2025-11-10,Size exchange,Closed,5,3
+189,343,2026-12-26,Refund,Closed,6,3
+190,51,2026-10-23,Size exchange,Closed,9,2
+191,652,2026-03-25,Quality issue,Closed,6,4
+192,438,2026-06-25,Refund,Closed,2,4
+193,634,2025-02-25,Refund,Closed,6,2
+194,374,2026-08-04,Product question,Closed,6,3
+195,773,2026-08-19,Delivery delay,Closed,9,2
+196,540,2026-05-13,Delivery delay,Closed,2,4
+197,18,2026-09-21,Size exchange,Closed,3,4
+198,593,2026-05-14,Delivery delay,Closed,9,1
+199,91,2025-09-08,Size exchange,Closed,4,4
+200,302,2026-05-24,Size exchange,Closed,3,4
+201,760,2025-03-27,Delivery delay,Closed,6,3
+202,718,2026-04-18,Size exchange,Closed,9,2
+203,584,2026-06-13,Delivery delay,Closed,6,3
+204,508,2026-11-06,Refund,Closed,1,4
+205,763,2026-08-27,Size exchange,Closed,9,2
+206,422,2025-08-24,Delivery delay,Closed,5,3
+207,781,2026-09-15,Delivery delay,Closed,5,4
+208,244,2025-08-17,Size exchange,Closed,1,4
+209,226,2026-01-05,Delivery delay,Closed,1,5
+210,356,2026-12-20,Delivery delay,Open,,
+211,412,2025-08-11,Quality issue,Closed,2,5
+212,776,2025-07-23,Delivery delay,Closed,1,4
+213,144,2025-03-22,Refund,Closed,8,2
+214,263,2025-06-21,Size exchange,Closed,9,2
+215,168,2026-10-01,Size exchange,Closed,3,5
+216,577,2026-10-12,Size exchange,Closed,7,3
+217,232,2026-05-24,Delivery delay,Closed,6,2
+218,616,2025-07-15,Delivery delay,Closed,6,2
+219,306,2026-07-09,Size exchange,Closed,3,5
+220,44,2026-03-27,Delivery delay,Closed,2,5
+221,326,2025-11-21,Size exchange,Closed,4,3
+222,448,2026-08-11,Delivery delay,Closed,9,2
+223,391,2026-11-03,Refund,Closed,1,4
+224,362,2026-10-28,Delivery delay,Closed,8,2
+225,79,2025-10-31,Size exchange,Closed,2,4
+226,73,2025-10-28,Refund,Closed,6,3
+227,16,2025-12-08,Size exchange,Closed,9,2
+228,777,2026-09-03,Size exchange,Closed,5,4
+229,376,2026-04-13,Size exchange,Closed,2,4
+230,490,2025-10-28,Size exchange,Closed,1,5
+231,168,2026-11-08,Product question,Closed,8,2
+232,138,2026-06-24,Quality issue,Closed,4,3
+233,277,2025-03-24,Quality issue,Closed,6,4
+234,255,2026-11-06,Size exchange,Closed,7,2
+235,62,2025-06-07,Product question,Closed,3,3
+236,401,2026-11-19,Size exchange,Closed,3,5
+237,175,2025-05-29,Size exchange,Closed,5,3
+238,72,2025-01-12,Size exchange,Closed,2,4
+239,7,2026-06-05,Product question,Closed,4,4
+240,639,2026-03-29,Size exchange,Closed,7,2
+241,488,2025-01-27,Size exchange,Closed,1,4
+242,391,2025-11-23,Size exchange,Closed,4,3
+243,776,2025-06-29,Delivery delay,Closed,7,3
+244,583,2026-04-04,Delivery delay,Closed,8,2
+245,421,2026-07-15,Delivery delay,Closed,9,2
+246,628,2025-09-20,Delivery delay,Closed,4,4
+247,167,2026-08-21,Size exchange,Closed,5,3
+248,468,2026-02-17,Delivery delay,Closed,6,2
+249,3,2026-12-26,Product question,Open,,
+250,36,2026-09-27,Quality issue,Closed,8,3
+251,374,2026-07-01,Size exchange,Closed,5,3
+252,579,2026-06-27,Delivery delay,Closed,1,5
+253,342,2026-04-30,Size exchange,Closed,4,4
+254,347,2026-11-11,Size exchange,Closed,7,2
+255,616,2026-07-15,Size exchange,Closed,5,4
+256,169,2025-06-14,Delivery delay,Closed,3,4
+257,234,2026-01-04,Delivery delay,Closed,9,2
+258,763,2026-05-05,Size exchange,Closed,5,3
+259,431,2025-11-20,Delivery delay,Closed,7,3
+260,346,2025-03-31,Size exchange,Closed,8,2
+261,565,2025-07-20,Size exchange,Closed,3,4
+262,214,2026-10-30,Size exchange,Closed,3,4
+263,402,2025-07-02,Size exchange,Closed,4,3
+264,426,2026-12-26,Product question,Open,,
+265,277,2026-09-09,Quality issue,Closed,5,3
+266,320,2026-08-12,Delivery delay,Closed,3,5
+267,732,2025-09-10,Product question,Closed,1,5
+268,508,2025-12-09,Quality issue,Closed,6,3
+269,276,2025-10-08,Delivery delay,Closed,7,3
+270,88,2025-03-31,Size exchange,Closed,4,4
+271,156,2026-04-07,Quality issue,Closed,2,4
+272,106,2025-07-01,Delivery delay,Closed,1,4
+273,73,2025-11-24,Delivery delay,Closed,2,4
+274,468,2026-11-15,Delivery delay,Closed,1,4
+275,710,2026-12-20,Size exchange,Open,,
+276,77,2026-05-03,Size exchange,Closed,7,2
+277,284,2025-04-21,Delivery delay,Closed,7,2
+278,402,2025-08-25,Size exchange,Closed,1,5
+279,479,2025-12-22,Delivery delay,Closed,5,3
+280,268,2025-05-07,Product question,Closed,1,5
+281,48,2026-05-31,Refund,Closed,4,3
+282,174,2025-03-03,Quality issue,Closed,8,3
+283,774,2025-05-04,Delivery delay,Closed,8,2
+284,356,2026-08-08,Quality issue,Closed,4,4
+285,638,2025-09-07,Delivery delay,Closed,3,4
+286,232,2025-03-07,Size exchange,Closed,5,3
+287,340,2026-08-04,Size exchange,Closed,2,4
+288,469,2026-01-15,Quality issue,Closed,7,3
+289,86,2026-05-11,Size exchange,Closed,9,1
+290,764,2026-11-28,Size exchange,Closed,9,2
+291,235,2026-03-08,Delivery delay,Closed,5,4
+292,666,2026-12-24,Refund,Open,,
+293,91,2025-07-28,Quality issue,Closed,1,5
+294,178,2025-09-11,Size exchange,Closed,8,2
+295,734,2025-01-23,Quality issue,Closed,5,4
+296,743,2025-01-16,Delivery delay,Closed,4,3
+297,234,2026-01-16,Delivery delay,Closed,7,3
+298,88,2026-10-04,Delivery delay,Closed,1,4
+299,207,2026-01-01,Size exchange,Closed,2,5
+300,597,2026-09-17,Size exchange,Closed,7,3
+301,312,2025-04-09,Product question,Closed,9,2
+302,369,2026-09-24,Size exchange,Closed,3,3
+303,773,2026-07-01,Size exchange,Closed,3,4
+304,617,2026-06-19,Delivery delay,Closed,7,3
+305,243,2025-12-19,Delivery delay,Closed,8,1
+306,552,2026-06-02,Product question,Closed,7,3
+307,62,2025-03-16,Product question,Closed,3,4
+308,346,2025-04-22,Delivery delay,Closed,8,3
+309,194,2026-08-07,Size exchange,Closed,4,4
+310,351,2025-02-11,Size exchange,Closed,8,2
+311,565,2026-04-13,Product question,Closed,3,5
+312,49,2026-07-29,Size exchange,Closed,4,3
+313,393,2026-09-21,Size exchange,Closed,1,4
+314,186,2026-08-06,Refund,Closed,7,2
+315,233,2025-07-29,Size exchange,Closed,6,2
+316,777,2026-09-16,Product question,Closed,6,3
+317,203,2025-04-27,Size exchange,Closed,6,3
+318,256,2026-11-06,Refund,Closed,1,5
+319,135,2026-12-21,Delivery delay,Open,,
+320,514,2026-01-02,Delivery delay,Closed,1,5
+321,505,2026-09-30,Size exchange,Closed,5,3
+322,148,2025-08-15,Product question,Closed,9,1
+323,91,2025-10-04,Quality issue,Closed,4,3
+324,616,2026-10-13,Refund,Closed,1,4
+325,498,2026-05-12,Delivery delay,Closed,7,2
+326,795,2026-08-04,Refund,Closed,3,4
+327,479,2026-04-20,Quality issue,Closed,3,4
+328,315,2026-01-02,Size exchange,Closed,9,2
+329,154,2025-07-12,Product question,Closed,2,5
+330,295,2025-06-24,Delivery delay,Closed,6,4
+331,365,2025-04-24,Refund,Closed,4,4
+332,683,2025-11-21,Size exchange,Closed,2,4
+333,365,2025-11-11,Size exchange,Closed,7,2
+334,119,2025-07-31,Refund,Closed,5,3
+335,255,2026-06-10,Size exchange,Closed,5,3
+336,529,2026-08-26,Size exchange,Closed,3,4
+337,232,2025-08-12,Delivery delay,Closed,5,4
+338,347,2026-11-02,Delivery delay,Closed,2,4
+339,269,2026-05-23,Product question,Closed,7,3
+340,514,2026-09-10,Product question,Closed,1,5
+341,316,2026-01-20,Size exchange,Closed,1,4
+342,412,2026-11-10,Delivery delay,Closed,7,2
+343,731,2026-12-22,Refund,Closed,8,3
+344,568,2025-10-04,Quality issue,Closed,7,3
+345,91,2025-07-20,Product question,Closed,8,2
+346,346,2025-04-28,Size exchange,Closed,9,2
+347,206,2026-02-16,Delivery delay,Closed,8,3
+348,280,2025-10-18,Size exchange,Closed,8,2
+349,178,2025-05-15,Refund,Closed,7,3
+350,630,2026-10-11,Delivery delay,Closed,7,3
+351,648,2026-12-26,Refund,Open,,
+352,515,2026-10-09,Size exchange,Closed,6,3
+353,469,2026-04-04,Delivery delay,Closed,9,2
+354,730,2025-11-18,Refund,Closed,7,3
+355,599,2026-09-28,Size exchange,Closed,4,4
+356,683,2025-06-22,Quality issue,Closed,9,1
+357,38,2026-12-26,Size exchange,Open,,
+358,399,2026-06-21,Size exchange,Closed,6,4
+359,147,2025-06-17,Product question,Closed,8,2
+360,392,2025-09-01,Size exchange,Closed,7,3
+361,1,2025-02-05,Product question,Closed,8,2
+362,67,2026-12-02,Size exchange,Closed,7,2
+363,514,2026-12-04,Size exchange,Closed,4,4
+364,125,2026-06-14,Delivery delay,Closed,7,2
+365,566,2026-06-17,Delivery delay,Closed,5,4
+366,369,2025-03-10,Size exchange,Closed,8,2
+367,175,2025-02-20,Quality issue,Closed,7,2
+368,555,2025-05-22,Size exchange,Closed,8,2
+369,168,2025-10-09,Refund,Closed,8,2
+370,614,2026-04-20,Size exchange,Closed,7,2
+371,294,2025-07-12,Delivery delay,Closed,8,3
+372,734,2026-02-27,Size exchange,Closed,2,5
+373,93,2026-07-19,Delivery delay,Closed,4,4
+374,400,2026-10-31,Refund,Closed,1,5
+375,771,2026-03-26,Size exchange,Closed,2,5
+376,21,2025-04-19,Refund,Closed,3,4
+377,527,2026-03-24,Quality issue,Closed,7,3
+378,346,2025-07-28,Refund,Closed,8,3
+379,776,2025-10-31,Quality issue,Closed,4,3
+380,475,2025-03-05,Refund,Closed,7,3
+381,406,2026-06-08,Size exchange,Closed,7,3
+382,309,2025-03-03,Size exchange,Closed,7,3
+383,506,2025-06-23,Refund,Closed,1,4
+384,369,2025-06-01,Delivery delay,Closed,8,2
+385,178,2026-04-14,Size exchange,Closed,6,4
+386,91,2026-02-01,Size exchange,Closed,5,4
+387,269,2026-12-26,Refund,Open,,
+388,212,2026-08-13,Quality issue,Closed,9,1
+389,467,2025-09-08,Refund,Closed,5,4
+390,776,2025-01-20,Size exchange,Closed,7,2
+391,658,2026-06-17,Delivery delay,Closed,2,4
+392,428,2026-03-17,Delivery delay,Closed,7,2
+393,389,2026-05-02,Delivery delay,Closed,4,3
+394,144,2026-02-14,Size exchange,Closed,8,3
+395,113,2025-11-21,Product question,Closed,9,2
+396,192,2026-06-09,Quality issue,Closed,3,3
+397,599,2026-02-10,Product question,Closed,1,4
+398,692,2026-07-15,Product question,Closed,6,3
+399,702,2026-03-15,Product question,Closed,8,2
+400,625,2026-07-24,Size exchange,Closed,3,4
+401,643,2025-08-24,Delivery delay,Closed,1,4
+402,518,2026-11-10,Product question,Closed,1,5
+403,221,2025-05-28,Product question,Closed,8,3
+404,503,2026-12-06,Size exchange,Closed,8,1
+405,583,2025-08-09,Quality issue,Closed,7,3
+406,655,2025-11-01,Quality issue,Closed,1,5
+407,488,2025-04-16,Quality issue,Closed,9,1
+408,662,2026-06-01,Quality issue,Closed,3,3
+409,48,2026-04-14,Delivery delay,Closed,3,4
+410,414,2026-12-20,Delivery delay,Open,,
+411,737,2026-06-21,Product question,Closed,7,3
+412,142,2025-03-02,Quality issue,Closed,1,5
+413,469,2026-07-22,Quality issue,Closed,2,4
+414,783,2026-10-15,Size exchange,Closed,2,5
+415,30,2025-06-12,Refund,Closed,3,3
+416,425,2025-12-24,Product question,Closed,1,5
+417,759,2025-10-09,Size exchange,Closed,1,4
+418,479,2025-06-23,Product question,Closed,6,2
+419,542,2025-05-07,Product question,Closed,4,4
+420,267,2026-06-03,Delivery delay,Closed,4,4
+421,247,2025-09-28,Delivery delay,Closed,5,3
+422,519,2026-05-08,Quality issue,Closed,9,1
+423,665,2025-06-01,Delivery delay,Closed,1,5
+424,193,2026-11-14,Delivery delay,Closed,5,4
+425,100,2026-03-21,Size exchange,Closed,2,5
+426,352,2026-07-21,Refund,Closed,7,2
+427,196,2026-03-09,Size exchange,Closed,7,2
+428,760,2025-09-20,Size exchange,Closed,4,4
+429,227,2025-03-30,Quality issue,Closed,1,4
+430,225,2025-12-03,Product question,Closed,8,3
+431,152,2026-07-24,Size exchange,Closed,4,3
+432,270,2025-07-30,Delivery delay,Closed,9,2
+433,75,2026-12-26,Delivery delay,Open,,
+434,401,2026-11-26,Quality issue,Closed,6,3
+435,451,2026-07-25,Size exchange,Closed,4,4
+436,559,2025-09-13,Size exchange,Closed,1,5
+437,79,2026-11-13,Size exchange,Closed,9,1
+438,253,2025-09-19,Product question,Closed,3,4
+439,166,2026-02-11,Quality issue,Closed,4,3
+440,235,2026-01-21,Refund,Closed,1,4
+441,393,2026-06-15,Size exchange,Closed,1,5
+442,343,2026-05-02,Delivery delay,Closed,2,4
+443,503,2026-12-20,Delivery delay,Open,,
+444,552,2025-07-07,Delivery delay,Closed,3,3
+445,372,2026-02-05,Size exchange,Closed,7,3
+446,333,2026-06-14,Size exchange,Closed,4,4
+447,277,2026-05-29,Size exchange,Closed,1,4
+448,488,2025-12-22,Delivery delay,Closed,3,3
+449,306,2026-05-18,Delivery delay,Closed,5,3
+450,719,2026-09-22,Size exchange,Closed,7,2
+451,425,2026-10-13,Product question,Closed,3,4
+452,688,2026-09-27,Size exchange,Closed,8,3
+453,403,2026-08-19,Quality issue,Closed,9,2
+454,606,2026-10-31,Size exchange,Closed,9,1
+455,566,2025-07-16,Product question,Closed,2,4
+456,160,2026-05-20,Refund,Closed,2,5
+457,467,2026-06-19,Size exchange,Closed,7,3
+458,620,2026-11-10,Size exchange,Closed,9,1
+459,495,2026-10-07,Quality issue,Closed,9,2
+460,616,2025-06-11,Product question,Closed,9,1
+461,743,2025-01-15,Product question,Closed,4,3
+462,708,2025-11-02,Quality issue,Closed,8,3
+463,192,2025-11-12,Product question,Closed,3,5
+464,8,2026-10-16,Product question,Closed,8,1
+465,514,2025-04-06,Delivery delay,Closed,6,3
+466,489,2026-10-15,Delivery delay,Closed,8,3
+467,721,2026-10-01,Product question,Closed,3,4
+468,637,2025-11-19,Size exchange,Closed,7,3
+469,81,2026-08-16,Quality issue,Closed,2,5
+470,713,2026-01-28,Size exchange,Closed,8,2
+471,763,2026-09-13,Quality issue,Closed,4,4
+472,506,2025-08-17,Quality issue,Closed,2,4
+473,607,2026-09-26,Delivery delay,Closed,8,2
+474,532,2025-11-06,Size exchange,Closed,3,4
+475,712,2026-11-05,Size exchange,Closed,3,4
+476,168,2026-07-20,Size exchange,Closed,4,3
+477,247,2025-06-29,Refund,Closed,1,5
+478,469,2026-08-11,Size exchange,Closed,4,4
+479,531,2026-08-17,Delivery delay,Closed,9,2
+480,175,2025-08-01,Refund,Closed,6,3
+481,277,2025-01-17,Product question,Closed,2,5
+482,73,2025-09-19,Delivery delay,Closed,4,3
+483,428,2025-08-01,Size exchange,Closed,4,4
+484,616,2025-08-16,Delivery delay,Closed,9,2
+485,422,2026-05-24,Delivery delay,Closed,8,2
+486,722,2025-09-14,Size exchange,Closed,3,5
+487,783,2026-04-12,Delivery delay,Closed,7,3
+488,106,2025-04-30,Quality issue,Closed,1,4
+489,776,2025-11-12,Refund,Closed,8,2
+490,280,2026-12-01,Size exchange,Closed,8,3
+491,319,2026-04-23,Size exchange,Closed,8,2
+492,763,2026-04-14,Size exchange,Closed,4,4
+493,29,2026-12-17,Delivery delay,Closed,4,4
+494,789,2026-03-08,Product question,Closed,2,4
+495,778,2026-10-19,Quality issue,Closed,5,3
+496,264,2025-06-03,Quality issue,Closed,2,5
+497,512,2026-07-04,Size exchange,Closed,3,4
+498,601,2025-11-27,Size exchange,Closed,1,4
+499,794,2026-03-17,Delivery delay,Closed,9,3
+500,479,2026-02-02,Size exchange,Closed,2,4
+501,542,2025-09-21,Quality issue,Closed,2,4
+502,156,2025-09-12,Product question,Closed,8,2
+503,542,2025-07-26,Size exchange,Closed,6,3
+504,638,2025-08-13,Refund,Closed,7,2
+505,503,2026-07-01,Delivery delay,Closed,1,5
+506,706,2026-02-19,Quality issue,Closed,6,3
+507,148,2026-12-12,Delivery delay,Open,,
+508,485,2026-12-26,Product question,Closed,9,1
+509,258,2025-07-16,Refund,Closed,9,1
+510,438,2025-05-02,Size exchange,Closed,8,2
+511,11,2025-09-06,Refund,Closed,2,4
+512,495,2026-06-06,Product question,Closed,7,2
+513,688,2026-12-18,Delivery delay,Closed,8,2
+514,221,2025-01-19,Delivery delay,Closed,4,3
+515,134,2025-06-01,Quality issue,Closed,6,3
+516,496,2026-05-14,Delivery delay,Closed,2,5
+517,765,2025-01-25,Delivery delay,Closed,5,4
+518,154,2025-07-31,Size exchange,Closed,7,2
+519,342,2025-02-02,Product question,Closed,4,4
+520,718,2025-03-13,Quality issue,Closed,7,2
+521,130,2026-04-10,Product question,Closed,1,4
+522,70,2025-05-05,Size exchange,Closed,9,3
+523,584,2026-09-25,Product question,Closed,3,5
+524,166,2026-06-29,Size exchange,Closed,7,3
+525,758,2026-09-23,Size exchange,Closed,4,3
+526,365,2025-01-20,Product question,Closed,5,4
+527,31,2025-07-28,Product question,Closed,1,5
+528,425,2026-05-18,Size exchange,Closed,6,3
+529,444,2025-04-20,Delivery delay,Closed,3,4
+530,178,2025-03-28,Size exchange,Closed,6,4
+531,241,2025-05-03,Size exchange,Closed,4,3
+532,479,2026-06-14,Product question,Closed,6,4
+533,527,2025-09-21,Size exchange,Closed,3,4
+534,558,2025-01-25,Size exchange,Closed,6,2
+535,428,2026-02-20,Delivery delay,Closed,9,2
+536,542,2025-11-03,Product question,Closed,8,2
+537,746,2025-11-16,Refund,Closed,5,3
+538,376,2026-04-24,Product question,Closed,2,4
+539,284,2026-01-27,Quality issue,Closed,3,4
+540,677,2026-03-23,Quality issue,Closed,7,2
+541,28,2026-09-17,Product question,Closed,6,3
+542,27,2026-01-05,Delivery delay,Closed,3,4
+543,452,2025-06-11,Product question,Closed,5,3
+544,470,2025-04-04,Delivery delay,Closed,6,3
+545,48,2026-11-06,Size exchange,Closed,7,2
+546,747,2025-12-21,Delivery delay,Closed,5,3
+547,233,2026-12-02,Size exchange,Closed,4,3
+548,409,2025-07-19,Size exchange,Closed,9,1
+549,714,2025-08-18,Quality issue,Closed,9,2
+550,469,2026-02-27,Quality issue,Closed,9,2
+551,192,2025-10-04,Size exchange,Closed,3,3
+552,452,2026-08-04,Refund,Closed,7,3
+553,119,2026-08-06,Delivery delay,Closed,3,4
+554,177,2026-12-26,Delivery delay,Open,,
+555,392,2025-09-21,Size exchange,Closed,9,2
+556,682,2025-07-31,Delivery delay,Closed,4,4
+557,11,2026-12-26,Quality issue,Closed,7,3
+558,686,2025-03-15,Quality issue,Closed,6,4
+559,330,2025-10-12,Refund,Closed,6,3
+560,19,2025-07-16,Delivery delay,Closed,5,3
+561,232,2025-09-30,Delivery delay,Closed,8,2
+562,300,2026-12-10,Size exchange,Open,,
+563,65,2025-09-04,Delivery delay,Closed,8,3
+564,584,2026-12-13,Delivery delay,Open,,
+565,423,2026-08-24,Size exchange,Closed,7,3
+566,383,2026-06-01,Refund,Closed,4,3
+567,543,2026-12-10,Refund,Open,,
+568,27,2026-02-12,Product question,Closed,4,3
+569,266,2025-10-28,Product question,Closed,2,4
+570,79,2026-11-29,Quality issue,Closed,2,4
+571,447,2025-11-07,Size exchange,Closed,9,2
+572,11,2026-09-16,Size exchange,Closed,6,2
+573,566,2026-03-07,Delivery delay,Closed,1,4
+574,492,2025-06-06,Delivery delay,Closed,5,3
+575,291,2026-12-05,Quality issue,Closed,7,3
+576,627,2025-08-07,Size exchange,Closed,3,4
+577,80,2026-04-07,Size exchange,Closed,5,3
+578,552,2025-06-05,Product question,Closed,8,2
+579,476,2026-03-23,Delivery delay,Closed,5,3
+580,619,2026-06-11,Quality issue,Closed,5,3
+581,16,2026-03-20,Quality issue,Closed,5,3
+582,124,2026-04-09,Product question,Closed,8,2
+583,730,2025-04-19,Product question,Closed,1,4
+584,161,2026-12-08,Size exchange,Open,,
+585,206,2025-12-07,Delivery delay,Closed,3,4
+586,514,2025-04-13,Size exchange,Closed,4,4
+587,571,2026-12-26,Size exchange,Open,,
+588,431,2026-01-11,Quality issue,Closed,2,4
+589,514,2026-06-08,Refund,Closed,2,4
+590,385,2025-04-16,Size exchange,Closed,1,5
+591,442,2026-05-04,Delivery delay,Closed,9,2
+592,126,2026-11-25,Size exchange,Closed,5,3
+593,508,2025-10-13,Refund,Closed,4,4
+594,229,2026-07-01,Size exchange,Closed,5,4
+595,676,2026-03-09,Quality issue,Closed,8,2
+596,734,2026-11-03,Quality issue,Closed,2,4
+597,792,2026-09-06,Product question,Closed,6,3
+598,784,2025-02-11,Delivery delay,Closed,3,3
+599,180,2026-02-20,Delivery delay,Closed,5,3
+600,163,2026-09-19,Delivery delay,Closed,1,5
+601,359,2026-10-11,Refund,Closed,1,5
+602,467,2026-09-29,Quality issue,Closed,7,2
+603,704,2025-05-27,Size exchange,Closed,2,4
+604,233,2026-12-05,Size exchange,Closed,6,3
+605,89,2026-02-07,Size exchange,Closed,5,4
+606,639,2025-05-15,Refund,Closed,6,3
+607,374,2025-10-03,Size exchange,Closed,6,3
+608,555,2025-11-23,Delivery delay,Closed,6,4
+609,86,2025-08-02,Quality issue,Closed,8,3
+610,315,2025-11-01,Size exchange,Closed,2,4
+611,789,2025-09-19,Size exchange,Closed,2,5
+612,365,2025-05-28,Size exchange,Closed,1,5
+613,720,2026-03-18,Quality issue,Closed,6,2
+614,232,2025-09-29,Size exchange,Closed,5,3
+615,189,2026-09-27,Size exchange,Closed,2,4
+616,393,2026-03-21,Size exchange,Closed,5,3
+617,284,2025-12-13,Size exchange,Closed,9,3
+618,438,2025-07-20,Product question,Closed,2,5
+619,17,2026-08-31,Quality issue,Closed,8,2
+620,7,2026-12-10,Delivery delay,Open,,
+621,29,2026-06-06,Quality issue,Closed,8,2
+622,59,2026-07-18,Quality issue,Closed,8,2
+623,298,2026-12-07,Size exchange,Open,,
+624,567,2026-10-15,Size exchange,Closed,8,2
+625,637,2026-01-08,Delivery delay,Closed,6,2
+626,342,2025-07-01,Product question,Closed,6,4
+627,8,2025-03-10,Size exchange,Closed,6,3
+628,416,2025-07-23,Size exchange,Closed,6,2
+629,356,2026-12-26,Size exchange,Open,,
+630,267,2026-11-09,Product question,Closed,5,3
+631,712,2025-06-17,Size exchange,Closed,5,3
+632,676,2025-07-13,Delivery delay,Closed,9,2
+633,346,2026-03-24,Size exchange,Closed,5,3
+634,86,2025-07-26,Size exchange,Closed,3,4
+635,760,2026-09-07,Product question,Closed,1,5
+636,759,2025-06-13,Delivery delay,Closed,4,3
+637,136,2026-08-23,Size exchange,Closed,8,2
+638,258,2025-05-11,Size exchange,Closed,6,4
+639,282,2026-02-09,Delivery delay,Closed,7,2
+640,403,2025-03-21,Delivery delay,Closed,6,3
+641,318,2025-09-27,Quality issue,Closed,3,5
+642,623,2026-05-22,Delivery delay,Closed,4,4
+643,431,2025-09-06,Product question,Closed,5,3
+644,216,2026-11-21,Delivery delay,Closed,1,5
+645,688,2026-11-18,Product question,Closed,7,3
+646,322,2025-05-27,Size exchange,Closed,2,5
+647,173,2026-01-31,Size exchange,Closed,1,4
+648,480,2026-07-06,Size exchange,Closed,8,2
+649,71,2025-09-14,Product question,Closed,3,5
+650,695,2025-02-15,Size exchange,Closed,4,4

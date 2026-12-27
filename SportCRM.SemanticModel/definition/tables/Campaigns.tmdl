@@ -1,0 +1,86 @@
+table Campaigns
+	lineageTag: 09d0e6b4-4f6c-586b-97a2-611c9c3a7fd7
+
+	measure 'Campaign Budget' = SUM ( Campaigns[Budget] )
+		formatString: #,0 "MAD"
+		lineageTag: 67e3b651-378f-52ac-9fc4-61f67d4d9ba1
+
+	measure 'Campaign Sales' = CALCULATE ( [Total Sales], NOT ISBLANK ( Sales[CampaignID] ) )
+		formatString: #,0 "MAD"
+		lineageTag: 26c3d04a-b437-5296-b619-fb8cde30fa01
+
+	measure 'Response Rate %' = DIVIDE ( SUM ( Campaigns[Responses] ), SUM ( Campaigns[Reached] ) )
+		formatString: 0.0%
+		lineageTag: 4e672d10-04ed-5c19-8399-f7897947a840
+
+	measure 'Campaign ROI %' = DIVIDE ( CALCULATE ( [Gross Margin], NOT ISBLANK ( Sales[CampaignID] ) ) - [Campaign Budget], [Campaign Budget] )
+		formatString: 0.0%
+		lineageTag: 1ef852c0-15ff-5532-b51f-6f141bf073ba
+
+	column CampaignID
+		dataType: int64
+		isKey
+		lineageTag: cc1a98bf-3f71-55a2-b76a-578b53663d33
+		summarizeBy: none
+		sourceColumn: CampaignID
+
+	column CampaignName
+		dataType: string
+		lineageTag: 99b647a7-b654-52f9-a832-6d4c4a0c85f4
+		summarizeBy: none
+		sourceColumn: CampaignName
+
+	column CampaignChannel
+		dataType: string
+		lineageTag: 56ae5755-df20-5224-aa15-996ddbb55f3b
+		summarizeBy: none
+		sourceColumn: CampaignChannel
+
+	column TargetCategory
+		dataType: string
+		lineageTag: 5eee287b-6679-53cc-8cd8-6abe787057e3
+		summarizeBy: none
+		sourceColumn: TargetCategory
+
+	column StartDate
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: 2ea4a521-bb67-539c-8449-c1c03687157a
+		summarizeBy: none
+		sourceColumn: StartDate
+
+	column EndDate
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: b1e9c414-d58a-51ad-af6f-597f3d115235
+		summarizeBy: none
+		sourceColumn: EndDate
+
+	column Budget
+		dataType: double
+		lineageTag: ea5594d0-f0d4-5742-aa76-57bbe84efe23
+		summarizeBy: none
+		sourceColumn: Budget
+
+	column Reached
+		dataType: int64
+		lineageTag: 620c51fa-2976-5dd1-b171-2995fa1c1ae1
+		summarizeBy: none
+		sourceColumn: Reached
+
+	column Responses
+		dataType: int64
+		lineageTag: 3c241046-074f-5a92-abc6-5a6349f3f90f
+		summarizeBy: none
+		sourceColumn: Responses
+
+	partition Campaigns = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "campaigns.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"CampaignID", Int64.Type}, {"CampaignName", type text}, {"CampaignChannel", type text}, {"TargetCategory", type text}, {"StartDate", type date}, {"EndDate", type date}, {"Budget", type number}, {"Reached", Int64.Type}, {"Responses", Int64.Type}}, "en-US")
+				in
+				    Typed

@@ -1,0 +1,9 @@
+CampaignID,CampaignName,CampaignChannel,TargetCategory,StartDate,EndDate,Budget,Reached,Responses
+1,Spring Running 2025,Email,Running,2025-03-01,2025-04-10,3000,8952,948
+2,Summer Swim 2025,Instagram,Swimming,2025-06-01,2025-07-11,4200,16116,1946
+3,Back to Sport 2025,SMS,Fitness,2025-09-01,2025-10-11,1800,12560,1485
+4,Winter Outdoor 2025,Google Ads,Outdoor,2025-11-15,2025-12-25,5500,11739,1038
+5,Spring Running 2026,Email,Running,2026-03-01,2026-04-10,3400,21281,2685
+6,World Football 2026,TikTok,Football,2026-06-01,2026-07-11,8000,15234,2108
+7,Back to Sport 2026,SMS,Fitness,2026-09-01,2026-10-11,2200,8753,871
+8,Winter Outdoor 2026,Google Ads,Outdoor,2026-11-15,2026-12-25,6000,9051,1120

@@ -1,0 +1,133 @@
+table Customers
+	lineageTag: 8d60b412-e07b-5b27-9c54-4e1b20d00774
+
+	measure 'Total Customers' = COUNTROWS ( Customers )
+		formatString: #,0
+		lineageTag: 72a042d1-5a5d-5623-997f-e456b8119613
+
+	measure 'Active Customers' = DISTINCTCOUNT ( Sales[CustomerID] )
+		formatString: #,0
+		lineageTag: 75a70ab6-fa57-5fe9-891a-9d5421b29d4f
+
+	measure 'Repeat Customers' = COUNTROWS ( FILTER ( VALUES ( Sales[CustomerID] ), [Orders] > 1 ) )
+		formatString: #,0
+		lineageTag: a5f8f67d-5d3a-5260-9f85-21b8b096253b
+
+	measure 'Repeat Rate %' = DIVIDE ( [Repeat Customers], [Active Customers] )
+		formatString: 0.0%
+		lineageTag: 04084ecb-89a4-5c94-9f8f-03984a1317fc
+
+	measure 'Revenue per Customer' = DIVIDE ( [Total Sales], [Active Customers] )
+		formatString: #,0 "MAD"
+		lineageTag: bcb48746-0bbf-5cb2-9aa2-b8eddb3bcc9b
+
+	measure 'Customers At Risk' = CALCULATE ( [Total Customers], Customers[Segment] = "At risk" ) + 0
+		formatString: #,0
+		lineageTag: 58adfdf9-39b6-5b1c-9c0d-85e6ba7f8408
+
+	column CustomerID
+		dataType: int64
+		isKey
+		lineageTag: f65bca18-5805-57b7-a914-49400d334d66
+		summarizeBy: none
+		sourceColumn: CustomerID
+
+	column CustomerName
+		dataType: string
+		lineageTag: 33d85abd-9051-5c55-abf3-321244d6b9f9
+		summarizeBy: none
+		sourceColumn: CustomerName
+
+	column Email
+		dataType: string
+		lineageTag: 5a415c9c-13c1-5db9-9389-541570f0202b
+		summarizeBy: none
+		sourceColumn: Email
+
+	column Gender
+		dataType: string
+		lineageTag: 12bbeb96-1764-51e8-9036-304cee620fa6
+		summarizeBy: none
+		sourceColumn: Gender
+
+	column Age
+		dataType: int64
+		lineageTag: b30d3c2f-fba6-5bdd-ada8-3be1801eecc7
+		summarizeBy: none
+		sourceColumn: Age
+
+	column AgeGroup
+		dataType: string
+		lineageTag: f7b674e6-db10-586e-8720-6607897347ea
+		summarizeBy: none
+		sourceColumn: AgeGroup
+
+	column City
+		dataType: string
+		lineageTag: d1113beb-27d2-5fc8-b7ec-5f57afc37f46
+		summarizeBy: none
+		sourceColumn: City
+
+	column FavouriteSport
+		dataType: string
+		lineageTag: c104693f-79c9-5d95-807f-b31eeea65c35
+		summarizeBy: none
+		sourceColumn: FavouriteSport
+
+	column AcquisitionSource
+		dataType: string
+		lineageTag: c2f54539-c5ab-5b1b-ab10-70f83208c58c
+		summarizeBy: none
+		sourceColumn: AcquisitionSource
+
+	column SignupDate
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: c29691ba-67de-510e-bbe9-2551ad3ab4c1
+		summarizeBy: none
+		sourceColumn: SignupDate
+
+	column LastPurchase = CALCULATE ( MAX ( Sales[OrderDate] ) )
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: 0b9c5c4a-c584-5bcb-971b-5be0266f972f
+		summarizeBy: none
+
+	column RecencyDays = IF ( ISBLANK ( Customers[LastPurchase] ), BLANK (), DATEDIFF ( Customers[LastPurchase], MAX ( Sales[OrderDate] ), DAY ) )
+		dataType: int64
+		formatString: 0
+		lineageTag: 48b04642-b3c7-567e-b5e9-f87b41b486ea
+		summarizeBy: none
+
+	column Frequency = CALCULATE ( DISTINCTCOUNT ( Sales[OrderID] ) ) + 0
+		dataType: int64
+		formatString: 0
+		lineageTag: 25e4ac63-b0aa-5b5f-b8ac-f9eacfde3b92
+		summarizeBy: none
+
+	column Monetary = CALCULATE ( SUM ( Sales[NetAmount] ) ) + 0
+		dataType: double
+		formatString: #,0
+		lineageTag: 1d7cf144-f67e-5e08-a9d0-69e62122f91a
+		summarizeBy: none
+
+	column Segment = SWITCH ( TRUE (), Customers[Frequency] = 0, "No purchase", Customers[RecencyDays] > 180, "Lost", Customers[RecencyDays] > 90, "At risk", Customers[Frequency] >= 10, "Champion", Customers[Frequency] >= 4, "Loyal", "Occasional" )
+		dataType: string
+		lineageTag: 30776965-581c-585e-ace1-f4c1df806d4d
+		summarizeBy: none
+
+	column LoyaltyTier = SWITCH ( TRUE (), Customers[Monetary] >= 8000, "Gold", Customers[Monetary] >= 3000, "Silver", "Bronze" )
+		dataType: string
+		lineageTag: e356736c-2d2f-5497-9312-09a83cd9033e
+		summarizeBy: none
+
+	partition Customers = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "customers.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"CustomerID", Int64.Type}, {"CustomerName", type text}, {"Email", type text}, {"Gender", type text}, {"Age", Int64.Type}, {"AgeGroup", type text}, {"City", type text}, {"FavouriteSport", type text}, {"AcquisitionSource", type text}, {"SignupDate", type date}}, "en-US")
+				in
+				    Typed

@@ -1,0 +1,37 @@
+ProductID,ProductName,Category,ProductLine,ListPrice,UnitCost
+1,Essential Running Shoes,Running,Essential,790,441.38
+2,Pro Running Shoes,Running,Pro,1146,520.57
+3,Essential Running T-Shirt,Running,Essential,190,94.38
+4,Pro Running T-Shirt,Running,Pro,276,134.67
+5,Essential Running Shorts,Running,Essential,210,120.79
+6,Pro Running Shorts,Running,Pro,304,171.77
+7,Essential Windbreaker,Running,Essential,450,270.75
+8,Pro Windbreaker,Running,Pro,652,303.04
+9,Essential Football Jersey,Football,Essential,320,166.95
+10,Pro Football Jersey,Football,Pro,464,211.15
+11,Essential Football Boots,Football,Essential,690,336.15
+12,Pro Football Boots,Football,Pro,1000,535.91
+13,Essential Football Socks,Football,Essential,70,31.82
+14,Pro Football Socks,Football,Pro,102,49.35
+15,Essential Training Tracksuit,Football,Essential,540,302.66
+16,Pro Training Tracksuit,Football,Pro,783,424.89
+17,Essential Compression Top,Fitness,Essential,260,126.74
+18,Pro Compression Top,Fitness,Pro,377,207.42
+19,Essential Leggings,Fitness,Essential,290,170.4
+20,Pro Leggings,Fitness,Pro,420,189.46
+21,Essential Sports Bra,Fitness,Essential,230,135.01
+22,Pro Sports Bra,Fitness,Pro,334,189.94
+23,Essential Gym Hoodie,Fitness,Essential,420,213.29
+24,Pro Gym Hoodie,Fitness,Pro,609,290.15
+25,Essential Hiking Jacket,Outdoor,Essential,890,545.33
+26,Pro Hiking Jacket,Outdoor,Pro,1290,654.32
+27,Essential Trail Shoes,Outdoor,Essential,850,395.9
+28,Pro Trail Shoes,Outdoor,Pro,1232,574.66
+29,Essential Fleece,Outdoor,Essential,390,231.69
+30,Pro Fleece,Outdoor,Pro,566,312.79
+31,Essential Swimsuit,Swimming,Essential,310,182.04
+32,Pro Swimsuit,Swimming,Pro,450,258.32
+33,Essential Swim Shorts,Swimming,Essential,180,97.41
+34,Pro Swim Shorts,Swimming,Pro,261,160.63
+35,Essential Swim Cap,Swimming,Essential,60,30.86
+36,Pro Swim Cap,Swimming,Pro,87,47.31

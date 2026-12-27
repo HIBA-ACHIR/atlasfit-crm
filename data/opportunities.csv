@@ -1,0 +1,221 @@
+OpportunityID,AccountName,SalesRep,Stage,DealValue,Probability,CreatedDate,CloseDate
+1,Tanger Company 001,Nadia,5. Won,73000,1.0,2026-03-05,2026-03-31
+2,Marrakech Swimming Club 002,Nadia,6. Lost,58000,0.0,2026-06-08,2026-07-25
+3,Tanger Private School 003,Nadia,6. Lost,26500,0.0,2025-05-28,2025-08-13
+4,Marrakech Football Club 004,Nadia,6. Lost,27500,0.0,2026-09-16,2026-10-21
+5,Casablanca Private School 005,Reda,6. Lost,55000,0.0,2025-05-17,2025-08-13
+6,Rabat Running Club 006,Nadia,5. Won,83500,1.0,2025-07-27,2025-10-24
+7,Casablanca Running Club 007,Reda,6. Lost,44500,0.0,2026-04-21,2026-06-25
+8,Rabat Company 008,Nadia,5. Won,22000,1.0,2025-05-20,2025-06-28
+9,Casablanca Football Club 009,Leila,1. Lead,67000,0.1,2026-11-17,2027-02-12
+10,Agadir Gym 010,Samir,5. Won,79500,1.0,2025-10-28,2025-11-14
+11,Tanger Swimming Club 011,Samir,5. Won,9000,1.0,2026-01-20,2026-02-18
+12,Casablanca Gym 012,Reda,5. Won,36000,1.0,2026-04-12,2026-05-22
+13,Marrakech Company 013,Leila,6. Lost,56000,0.0,2025-04-29,2025-06-11
+14,Marrakech Football Club 014,Nadia,5. Won,115000,1.0,2025-06-27,2025-09-12
+15,Marrakech Football Club 015,Leila,1. Lead,43500,0.1,2026-10-15,2027-01-06
+16,Fes Running Club 016,Reda,6. Lost,32000,0.0,2026-07-29,2026-10-04
+17,Fes Gym 017,Leila,6. Lost,75500,0.0,2026-09-17,2026-10-26
+18,Fes Company 018,Leila,2. Qualified,35500,0.25,2026-02-07,2027-01-18
+19,Fes Swimming Club 019,Nadia,5. Won,16500,1.0,2026-01-04,2026-03-05
+20,Casablanca Private School 020,Samir,3. Proposal,24500,0.5,2025-05-25,2027-02-20
+21,Agadir Private School 021,Reda,5. Won,8500,1.0,2025-11-26,2026-01-23
+22,Marrakech Private School 022,Leila,6. Lost,15000,0.0,2025-03-27,2025-05-30
+23,Marrakech Private School 023,Nadia,6. Lost,41000,0.0,2025-12-11,2026-02-01
+24,Casablanca Gym 024,Nadia,5. Won,89500,1.0,2025-11-17,2025-12-11
+25,Casablanca Swimming Club 025,Leila,5. Won,17000,1.0,2025-07-29,2025-10-12
+26,Casablanca Private School 026,Reda,6. Lost,16500,0.0,2025-09-10,2025-11-18
+27,Casablanca Football Club 027,Samir,6. Lost,60000,0.0,2025-05-25,2025-06-21
+28,Marrakech Gym 028,Nadia,5. Won,13000,1.0,2026-07-09,2026-09-22
+29,Tanger Private School 029,Samir,5. Won,30000,1.0,2025-03-03,2025-05-27
+30,Fes Running Club 030,Leila,6. Lost,112000,0.0,2025-12-22,2026-02-17
+31,Fes Swimming Club 031,Samir,5. Won,111000,1.0,2025-05-26,2025-06-17
+32,Tanger Football Club 032,Nadia,5. Won,52000,1.0,2025-09-30,2025-10-27
+33,Agadir Gym 033,Leila,5. Won,104500,1.0,2026-01-27,2026-03-01
+34,Casablanca Running Club 034,Samir,6. Lost,94500,0.0,2026-08-11,2026-10-24
+35,Fes Gym 035,Samir,6. Lost,105000,0.0,2026-06-13,2026-07-16
+36,Agadir Swimming Club 036,Samir,6. Lost,18500,0.0,2026-06-22,2026-07-31
+37,Casablanca Private School 037,Leila,6. Lost,69500,0.0,2026-04-19,2026-05-21
+38,Fes Football Club 038,Leila,2. Qualified,58000,0.25,2025-01-24,2027-01-12
+39,Rabat Private School 039,Samir,5. Won,35000,1.0,2025-05-13,2025-06-28
+40,Rabat Company 040,Reda,5. Won,27500,1.0,2026-07-14,2026-09-06
+41,Rabat Private School 041,Nadia,4. Negotiation,62000,0.75,2026-12-15,2027-02-24
+42,Tanger Gym 042,Reda,5. Won,37500,1.0,2025-08-02,2025-09-12
+43,Tanger Running Club 043,Samir,4. Negotiation,107500,0.75,2025-01-03,2027-01-16
+44,Agadir Private School 044,Samir,5. Won,18500,1.0,2025-01-31,2025-02-22
+45,Casablanca Gym 045,Leila,5. Won,21000,1.0,2026-07-09,2026-08-14
+46,Fes Football Club 046,Samir,6. Lost,104500,0.0,2025-02-14,2025-03-16
+47,Marrakech Football Club 047,Nadia,5. Won,112500,1.0,2025-10-04,2025-10-23
+48,Marrakech Football Club 048,Leila,5. Won,97000,1.0,2026-08-18,2026-10-02
+49,Tanger Company 049,Samir,3. Proposal,93000,0.5,2025-01-21,2027-01-30
+50,Agadir Swimming Club 050,Samir,5. Won,27500,1.0,2026-06-24,2026-08-19
+51,Tanger Running Club 051,Samir,5. Won,67500,1.0,2025-06-16,2025-08-29
+52,Marrakech Private School 052,Reda,5. Won,82000,1.0,2025-12-10,2026-02-18
+53,Casablanca Football Club 053,Reda,5. Won,26500,1.0,2025-06-29,2025-08-26
+54,Tanger Private School 054,Samir,5. Won,25500,1.0,2026-01-04,2026-03-12
+55,Casablanca Running Club 055,Leila,6. Lost,15000,0.0,2025-07-11,2025-08-17
+56,Rabat Gym 056,Nadia,6. Lost,43000,0.0,2026-09-20,2026-11-19
+57,Fes Private School 057,Reda,5. Won,103500,1.0,2026-09-16,2026-10-10
+58,Fes Private School 058,Leila,6. Lost,71500,0.0,2025-01-23,2025-03-07
+59,Rabat Private School 059,Nadia,6. Lost,45000,0.0,2026-04-06,2026-05-06
+60,Fes Gym 060,Leila,5. Won,26500,1.0,2026-08-27,2026-10-30
+61,Marrakech Swimming Club 061,Samir,6. Lost,34000,0.0,2025-08-23,2025-11-08
+62,Fes Private School 062,Leila,6. Lost,67500,0.0,2025-08-12,2025-09-21
+63,Fes Running Club 063,Samir,2. Qualified,76500,0.25,2026-10-28,2027-02-24
+64,Tanger Private School 064,Samir,5. Won,111500,1.0,2025-12-31,2026-03-14
+65,Marrakech Swimming Club 065,Leila,4. Negotiation,36000,0.75,2026-10-07,2027-01-05
+66,Tanger Company 066,Samir,1. Lead,75500,0.1,2026-10-13,2027-02-14
+67,Fes Gym 067,Reda,6. Lost,60000,0.0,2025-04-16,2025-06-09
+68,Agadir Football Club 068,Leila,5. Won,48000,1.0,2026-06-29,2026-07-28
+69,Casablanca Swimming Club 069,Samir,5. Won,106500,1.0,2025-01-25,2025-02-19
+70,Casablanca Running Club 070,Samir,5. Won,111000,1.0,2025-12-28,2026-01-24
+71,Agadir Company 071,Leila,6. Lost,109500,0.0,2026-09-02,2026-10-02
+72,Casablanca Private School 072,Nadia,6. Lost,16000,0.0,2026-09-13,2026-10-11
+73,Rabat Company 073,Leila,4. Negotiation,9000,0.75,2026-05-15,2027-01-28
+74,Agadir Gym 074,Nadia,6. Lost,53500,0.0,2025-03-23,2025-05-30
+75,Rabat Football Club 075,Leila,5. Won,14000,1.0,2026-02-20,2026-04-09
+76,Casablanca Running Club 076,Leila,6. Lost,61000,0.0,2026-01-19,2026-02-11
+77,Marrakech Gym 077,Leila,1. Lead,78500,0.1,2026-09-17,2027-01-15
+78,Agadir Private School 078,Leila,6. Lost,18500,0.0,2025-05-09,2025-06-01
+79,Fes Gym 079,Reda,6. Lost,71500,0.0,2026-08-19,2026-09-19
+80,Rabat Gym 080,Samir,2. Qualified,65500,0.25,2025-04-18,2027-02-19
+81,Casablanca Gym 081,Reda,6. Lost,111500,0.0,2026-01-10,2026-02-11
+82,Marrakech Company 082,Nadia,6. Lost,49500,0.0,2025-02-06,2025-03-18
+83,Casablanca Running Club 083,Reda,6. Lost,107000,0.0,2026-02-24,2026-04-06
+84,Tanger Gym 084,Nadia,6. Lost,109000,0.0,2025-03-22,2025-05-11
+85,Fes Running Club 085,Nadia,5. Won,91000,1.0,2025-03-14,2025-05-17
+86,Agadir Gym 086,Samir,5. Won,10500,1.0,2025-03-10,2025-05-27
+87,Agadir Gym 087,Nadia,2. Qualified,78000,0.25,2026-11-30,2027-01-23
+88,Rabat Private School 088,Samir,5. Won,64500,1.0,2025-04-20,2025-05-17
+89,Agadir Running Club 089,Reda,6. Lost,40500,0.0,2025-01-04,2025-04-02
+90,Marrakech Private School 090,Nadia,5. Won,65500,1.0,2025-04-16,2025-05-03
+91,Casablanca Swimming Club 091,Leila,5. Won,96500,1.0,2026-02-26,2026-05-13
+92,Rabat Running Club 092,Nadia,6. Lost,32000,0.0,2025-05-14,2025-07-02
+93,Rabat Company 093,Samir,5. Won,78500,1.0,2025-04-01,2025-05-28
+94,Rabat Football Club 094,Leila,1. Lead,105500,0.1,2026-10-28,2027-02-22
+95,Fes Company 095,Samir,6. Lost,50000,0.0,2026-06-29,2026-08-27
+96,Rabat Gym 096,Leila,5. Won,100000,1.0,2026-07-03,2026-08-09
+97,Rabat Football Club 097,Nadia,6. Lost,62000,0.0,2026-05-11,2026-05-26
+98,Marrakech Gym 098,Leila,6. Lost,83500,0.0,2026-03-21,2026-04-21
+99,Marrakech Private School 099,Samir,6. Lost,23500,0.0,2025-07-16,2025-09-05
+100,Marrakech Swimming Club 100,Reda,2. Qualified,16000,0.25,2026-08-26,2027-01-31
+101,Rabat Football Club 101,Leila,6. Lost,34500,0.0,2025-01-08,2025-04-04
+102,Casablanca Football Club 102,Samir,5. Won,29000,1.0,2025-10-11,2025-12-27
+103,Marrakech Gym 103,Reda,5. Won,66500,1.0,2025-12-06,2026-02-03
+104,Agadir Running Club 104,Reda,5. Won,47500,1.0,2025-09-02,2025-10-20
+105,Fes Swimming Club 105,Reda,5. Won,29000,1.0,2026-06-19,2026-09-07
+106,Marrakech Football Club 106,Reda,6. Lost,31000,0.0,2025-06-15,2025-07-28
+107,Fes Running Club 107,Nadia,6. Lost,32500,0.0,2026-04-04,2026-05-22
+108,Casablanca Gym 108,Leila,5. Won,9000,1.0,2025-08-24,2025-11-09
+109,Fes Swimming Club 109,Leila,5. Won,101000,1.0,2025-12-14,2026-03-02
+110,Casablanca Swimming Club 110,Reda,5. Won,100500,1.0,2025-12-10,2026-01-17
+111,Fes Gym 111,Reda,2. Qualified,92500,0.25,2025-02-16,2026-12-31
+112,Rabat Gym 112,Leila,5. Won,89500,1.0,2025-10-15,2025-11-05
+113,Rabat Private School 113,Nadia,5. Won,109500,1.0,2025-08-04,2025-10-05
+114,Fes Swimming Club 114,Leila,5. Won,38500,1.0,2025-02-25,2025-04-21
+115,Tanger Company 115,Samir,5. Won,89500,1.0,2026-07-11,2026-09-12
+116,Agadir Running Club 116,Samir,5. Won,86500,1.0,2025-07-13,2025-09-09
+117,Agadir Swimming Club 117,Samir,5. Won,117000,1.0,2025-03-14,2025-05-29
+118,Fes Private School 118,Samir,1. Lead,110500,0.1,2026-12-12,2027-02-14
+119,Fes Gym 119,Leila,6. Lost,71500,0.0,2025-11-19,2026-01-04
+120,Agadir Private School 120,Reda,5. Won,77000,1.0,2026-05-25,2026-07-19
+121,Fes Running Club 121,Nadia,4. Negotiation,58500,0.75,2025-08-03,2027-02-02
+122,Marrakech Gym 122,Nadia,5. Won,85000,1.0,2026-03-05,2026-04-20
+123,Fes Football Club 123,Leila,5. Won,73000,1.0,2025-03-25,2025-05-12
+124,Tanger Football Club 124,Samir,5. Won,94500,1.0,2025-06-26,2025-09-08
+125,Casablanca Swimming Club 125,Samir,6. Lost,12000,0.0,2025-09-23,2025-10-22
+126,Tanger Running Club 126,Samir,5. Won,20000,1.0,2026-03-15,2026-05-03
+127,Tanger Swimming Club 127,Samir,6. Lost,84000,0.0,2025-07-05,2025-09-12
+128,Marrakech Football Club 128,Reda,5. Won,73500,1.0,2025-01-18,2025-03-02
+129,Tanger Gym 129,Reda,5. Won,36000,1.0,2025-09-12,2025-11-12
+130,Tanger Private School 130,Nadia,6. Lost,50500,0.0,2025-11-06,2026-01-01
+131,Rabat Football Club 131,Samir,3. Proposal,70000,0.5,2026-12-11,2027-02-14
+132,Tanger Running Club 132,Samir,2. Qualified,93500,0.25,2026-02-15,2027-01-27
+133,Agadir Swimming Club 133,Reda,4. Negotiation,37000,0.75,2026-03-20,2027-02-05
+134,Tanger Running Club 134,Leila,5. Won,82000,1.0,2025-11-02,2025-12-26
+135,Marrakech Swimming Club 135,Reda,5. Won,116500,1.0,2025-07-29,2025-09-01
+136,Fes Company 136,Reda,5. Won,68500,1.0,2026-09-22,2026-11-12
+137,Agadir Football Club 137,Reda,6. Lost,18500,0.0,2025-08-07,2025-09-11
+138,Tanger Running Club 138,Samir,6. Lost,113500,0.0,2025-03-24,2025-06-12
+139,Agadir Running Club 139,Leila,6. Lost,33500,0.0,2025-09-27,2025-12-08
+140,Casablanca Football Club 140,Leila,1. Lead,86500,0.1,2025-05-15,2027-02-03
+141,Fes Company 141,Reda,5. Won,58000,1.0,2025-09-17,2025-10-16
+142,Agadir Swimming Club 142,Leila,5. Won,95500,1.0,2026-09-10,2026-10-05
+143,Rabat Swimming Club 143,Leila,6. Lost,42000,0.0,2025-02-28,2025-04-27
+144,Casablanca Company 144,Nadia,5. Won,82500,1.0,2025-01-22,2025-03-12
+145,Fes Private School 145,Nadia,5. Won,116000,1.0,2026-08-23,2026-11-14
+146,Rabat Running Club 146,Nadia,6. Lost,47500,0.0,2025-05-06,2025-06-26
+147,Marrakech Football Club 147,Samir,5. Won,53500,1.0,2025-05-15,2025-07-25
+148,Agadir Swimming Club 148,Samir,6. Lost,117000,0.0,2025-03-25,2025-04-30
+149,Fes Running Club 149,Nadia,5. Won,79500,1.0,2026-05-29,2026-07-10
+150,Tanger Swimming Club 150,Samir,3. Proposal,36500,0.5,2025-04-29,2027-01-22
+151,Casablanca Football Club 151,Samir,5. Won,90500,1.0,2025-03-31,2025-04-29
+152,Tanger Football Club 152,Nadia,6. Lost,118000,0.0,2026-08-20,2026-10-06
+153,Marrakech Swimming Club 153,Leila,5. Won,30500,1.0,2025-06-04,2025-08-03
+154,Casablanca Swimming Club 154,Samir,6. Lost,14500,0.0,2026-02-14,2026-03-30
+155,Tanger Running Club 155,Nadia,4. Negotiation,42000,0.75,2026-06-09,2027-01-27
+156,Fes Running Club 156,Nadia,4. Negotiation,35000,0.75,2026-11-24,2027-02-21
+157,Tanger Private School 157,Reda,5. Won,103000,1.0,2025-11-26,2025-12-16
+158,Marrakech Company 158,Samir,3. Proposal,111000,0.5,2026-10-31,2027-02-23
+159,Tanger Company 159,Nadia,5. Won,76500,1.0,2026-06-30,2026-09-15
+160,Fes Private School 160,Nadia,5. Won,30000,1.0,2026-03-05,2026-05-25
+161,Agadir Running Club 161,Nadia,5. Won,52500,1.0,2025-03-24,2025-05-14
+162,Tanger Football Club 162,Leila,6. Lost,26500,0.0,2026-09-09,2026-10-20
+163,Rabat Running Club 163,Samir,5. Won,99000,1.0,2026-04-20,2026-06-16
+164,Rabat Company 164,Leila,5. Won,15000,1.0,2025-08-03,2025-09-01
+165,Rabat Company 165,Samir,5. Won,71500,1.0,2025-11-25,2026-02-03
+166,Tanger Football Club 166,Nadia,6. Lost,80500,0.0,2026-01-18,2026-04-07
+167,Marrakech Running Club 167,Samir,5. Won,73500,1.0,2026-03-17,2026-04-16
+168,Fes Private School 168,Leila,6. Lost,100000,0.0,2025-09-08,2025-11-27
+169,Agadir Private School 169,Leila,5. Won,66000,1.0,2025-02-15,2025-04-25
+170,Rabat Swimming Club 170,Reda,5. Won,47000,1.0,2026-03-27,2026-05-23
+171,Rabat Company 171,Reda,5. Won,13000,1.0,2026-09-25,2026-11-22
+172,Agadir Company 172,Reda,6. Lost,24000,0.0,2025-08-21,2025-09-14
+173,Agadir Swimming Club 173,Leila,6. Lost,22000,0.0,2026-01-23,2026-03-10
+174,Marrakech Gym 174,Reda,2. Qualified,118500,0.25,2026-10-10,2027-02-10
+175,Fes Company 175,Nadia,5. Won,94000,1.0,2026-02-07,2026-04-20
+176,Casablanca Company 176,Leila,5. Won,49000,1.0,2025-08-12,2025-10-25
+177,Tanger Private School 177,Leila,6. Lost,108000,0.0,2026-07-06,2026-07-23
+178,Marrakech Running Club 178,Samir,6. Lost,46500,0.0,2025-04-30,2025-05-20
+179,Tanger Gym 179,Leila,5. Won,103500,1.0,2025-12-01,2026-02-09
+180,Fes Football Club 180,Reda,5. Won,87000,1.0,2025-08-03,2025-10-27
+181,Rabat Gym 181,Nadia,6. Lost,44000,0.0,2025-05-27,2025-06-28
+182,Tanger Company 182,Reda,5. Won,11500,1.0,2025-07-07,2025-08-20
+183,Agadir Swimming Club 183,Reda,6. Lost,71500,0.0,2025-11-06,2026-01-17
+184,Rabat Gym 184,Reda,6. Lost,50500,0.0,2025-02-17,2025-03-15
+185,Fes Gym 185,Leila,6. Lost,88500,0.0,2026-04-04,2026-06-30
+186,Agadir Football Club 186,Nadia,6. Lost,30500,0.0,2026-04-28,2026-06-26
+187,Agadir Gym 187,Nadia,5. Won,16500,1.0,2026-09-07,2026-10-08
+188,Fes Private School 188,Samir,5. Won,68500,1.0,2025-08-28,2025-09-13
+189,Marrakech Football Club 189,Leila,6. Lost,98000,0.0,2025-10-01,2025-12-25
+190,Casablanca Gym 190,Reda,5. Won,76500,1.0,2025-10-31,2025-11-25
+191,Agadir Running Club 191,Samir,5. Won,87500,1.0,2025-05-18,2025-07-24
+192,Tanger Company 192,Reda,5. Won,19000,1.0,2025-09-03,2025-10-06
+193,Fes Swimming Club 193,Reda,5. Won,39500,1.0,2025-09-02,2025-09-19
+194,Tanger Swimming Club 194,Leila,5. Won,103500,1.0,2026-07-30,2026-09-13
+195,Casablanca Private School 195,Nadia,6. Lost,44000,0.0,2025-07-23,2025-09-27
+196,Agadir Private School 196,Samir,6. Lost,61500,0.0,2026-05-26,2026-06-19
+197,Agadir Football Club 197,Nadia,6. Lost,90500,0.0,2025-03-31,2025-05-25
+198,Rabat Company 198,Reda,1. Lead,29000,0.1,2025-03-18,2027-02-11
+199,Agadir Company 199,Samir,3. Proposal,99000,0.5,2025-08-30,2027-02-16
+200,Fes Swimming Club 200,Reda,3. Proposal,13000,0.5,2026-11-24,2027-02-21
+201,Fes Company 201,Nadia,6. Lost,8500,0.0,2025-03-07,2025-03-26
+202,Fes Gym 202,Leila,5. Won,46000,1.0,2026-05-08,2026-06-10
+203,Casablanca Company 203,Samir,5. Won,42000,1.0,2026-03-27,2026-04-15
+204,Marrakech Private School 204,Samir,1. Lead,27000,0.1,2025-05-07,2027-01-13
+205,Rabat Private School 205,Samir,5. Won,19500,1.0,2025-12-14,2026-02-04
+206,Marrakech Running Club 206,Leila,5. Won,13500,1.0,2026-05-23,2026-08-16
+207,Agadir Swimming Club 207,Reda,5. Won,18000,1.0,2025-06-09,2025-07-10
+208,Tanger Football Club 208,Nadia,5. Won,9000,1.0,2025-02-26,2025-04-29
+209,Tanger Company 209,Reda,6. Lost,38500,0.0,2025-10-27,2026-01-25
+210,Fes Swimming Club 210,Reda,6. Lost,116500,0.0,2025-11-14,2025-12-02
+211,Marrakech Company 211,Leila,5. Won,34000,1.0,2025-11-05,2025-11-25
+212,Rabat Running Club 212,Samir,3. Proposal,44000,0.5,2025-04-19,2027-02-17
+213,Tanger Running Club 213,Leila,6. Lost,19000,0.0,2025-03-09,2025-05-22
+214,Agadir Running Club 214,Reda,2. Qualified,80000,0.25,2026-12-08,2027-02-15
+215,Marrakech Gym 215,Leila,5. Won,54500,1.0,2026-03-04,2026-03-21
+216,Casablanca Swimming Club 216,Samir,6. Lost,16000,0.0,2026-07-14,2026-08-05
+217,Fes Gym 217,Samir,6. Lost,83500,0.0,2025-02-18,2025-05-11
+218,Marrakech Football Club 218,Nadia,1. Lead,69000,0.1,2026-10-13,2027-01-24
+219,Casablanca Private School 219,Reda,5. Won,109500,1.0,2026-02-28,2026-04-25
+220,Marrakech Company 220,Leila,5. Won,11000,1.0,2026-06-02,2026-06-22

@@ -1,0 +1,2 @@
+expression DataFolder = "C:\Users\Hiba\Desktop\crm\data\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 137a47c8-bfb2-5a7b-9b64-f4f94be31a20

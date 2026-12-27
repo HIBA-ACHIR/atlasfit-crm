@@ -1,0 +1,72 @@
+table Tickets
+	lineageTag: a2edb165-398e-50f9-8a81-f596528135d9
+
+	measure 'Ticket Count' = COUNTROWS ( Tickets )
+		formatString: #,0
+		lineageTag: 9759464e-cc33-5a32-b048-16b101de1c39
+
+	measure 'Open Tickets' = CALCULATE ( [Ticket Count], Tickets[Status] = "Open" ) + 0
+		formatString: #,0
+		lineageTag: 7a5b5d5a-9324-5d63-8a36-cd6739c6c2f9
+
+	measure 'Avg Resolution Days' = AVERAGE ( Tickets[ResolutionDays] )
+		formatString: 0.0
+		lineageTag: 8c5e8d36-922f-5ba4-a9e0-ddc64e5a80cd
+
+	measure 'Avg Satisfaction' = AVERAGE ( Tickets[Satisfaction] )
+		formatString: 0.00
+		lineageTag: 623e081b-f28f-59a1-b5fc-86f36f689082
+
+	column TicketID
+		dataType: int64
+		lineageTag: 1863b34f-0152-5234-ace2-1c74c16ab0d4
+		summarizeBy: none
+		sourceColumn: TicketID
+
+	column CustomerID
+		dataType: int64
+		lineageTag: 783619d7-0fc9-5843-9708-0c4c4cf4ce01
+		summarizeBy: none
+		sourceColumn: CustomerID
+
+	column OpenedDate
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: a6e175a3-57c4-5153-a703-3da33492e58c
+		summarizeBy: none
+		sourceColumn: OpenedDate
+
+	column TicketType
+		dataType: string
+		lineageTag: e8914aaa-05d8-5921-93a0-6d4ad8c04f87
+		summarizeBy: none
+		sourceColumn: TicketType
+
+	column Status
+		dataType: string
+		lineageTag: db9fa9ea-94b4-59cc-9769-f0a598c6c778
+		summarizeBy: none
+		sourceColumn: Status
+
+	column ResolutionDays
+		dataType: int64
+		lineageTag: 3d0f0bdb-4b96-5220-a8c1-5975d628ba75
+		summarizeBy: none
+		sourceColumn: ResolutionDays
+
+	column Satisfaction
+		dataType: int64
+		lineageTag: 1acb094d-c450-592c-a29d-c3b5f091d51c
+		summarizeBy: none
+		sourceColumn: Satisfaction
+
+	partition Tickets = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "tickets.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"TicketID", Int64.Type}, {"CustomerID", Int64.Type}, {"OpenedDate", type date}, {"TicketType", type text}, {"Status", type text}, {"ResolutionDays", Int64.Type}, {"Satisfaction", Int64.Type}}, "en-US")
+				in
+				    Typed

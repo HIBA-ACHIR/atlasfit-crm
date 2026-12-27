@@ -1,0 +1,32 @@
+relationship 49b06533-cdda-59e4-89d2-8b97fbe09eda
+	fromColumn: Sales.OrderDate
+	toColumn: Calendar.Date
+
+relationship a75d2404-32e1-5335-a3ea-9101a9bc8ab9
+	fromColumn: Sales.CustomerID
+	toColumn: Customers.CustomerID
+
+relationship 3c42299c-4631-55f9-a93a-7917488c917b
+	fromColumn: Sales.ProductID
+	toColumn: Products.ProductID
+
+relationship bd59c493-3124-5b72-8e08-6f2c03619c64
+	fromColumn: Sales.StoreID
+	toColumn: Stores.StoreID
+
+relationship 54c118d0-fa5a-5a1b-9c34-9c93cbde530c
+	fromColumn: Sales.CampaignID
+	toColumn: Campaigns.CampaignID
+
+relationship a5fb53e6-8142-55a5-b088-de006638368a
+	fromColumn: Tickets.CustomerID
+	toColumn: Customers.CustomerID
+
+relationship da83d827-3387-5092-b546-d0c4b543c7e5
+	fromColumn: Tickets.OpenedDate
+	toColumn: Calendar.Date
+
+relationship 7f3b0d9c-f024-59da-965d-654941b991de
+	fromColumn: Opportunities.CreatedDate
+	toColumn: Calendar.Date
+

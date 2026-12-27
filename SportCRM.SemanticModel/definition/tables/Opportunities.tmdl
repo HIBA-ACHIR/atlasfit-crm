@@ -1,0 +1,87 @@
+table Opportunities
+	lineageTag: 9ad99986-8459-5de3-a392-f9ec7fe34ebb
+
+	measure Deals = COUNTROWS ( Opportunities )
+		formatString: #,0
+		lineageTag: dd5700f3-419d-5f0a-8e98-6235be7741b9
+
+	measure 'Deal Value' = SUM ( Opportunities[DealValue] )
+		formatString: #,0 "MAD"
+		lineageTag: 46fe1835-5557-51fd-b661-152436ddf30f
+
+	measure 'Open Pipeline' = CALCULATE ( [Deal Value], NOT Opportunities[Stage] IN { "5. Won", "6. Lost" } )
+		formatString: #,0 "MAD"
+		lineageTag: 91650866-449d-5e70-8883-9ca78f236a34
+
+	measure 'Weighted Pipeline' = CALCULATE ( SUMX ( Opportunities, Opportunities[DealValue] * Opportunities[Probability] ), NOT Opportunities[Stage] IN { "5. Won", "6. Lost" } )
+		formatString: #,0 "MAD"
+		lineageTag: 427d56e6-a52f-5a95-931d-f8f68416ec8c
+
+	measure 'Won Value' = CALCULATE ( [Deal Value], Opportunities[Stage] = "5. Won" )
+		formatString: #,0 "MAD"
+		lineageTag: 832a4eb9-bfe7-56a9-af45-eefd4406474d
+
+	measure 'Win Rate %' = DIVIDE ( CALCULATE ( [Deals], Opportunities[Stage] = "5. Won" ), CALCULATE ( [Deals], Opportunities[Stage] IN { "5. Won", "6. Lost" } ) )
+		formatString: 0.0%
+		lineageTag: 1b594f9e-8ec5-5552-ac1e-9c2cc10d592a
+
+	column OpportunityID
+		dataType: int64
+		lineageTag: 559d4864-9803-534b-9f71-0217733bfd1a
+		summarizeBy: none
+		sourceColumn: OpportunityID
+
+	column AccountName
+		dataType: string
+		lineageTag: 69488ba7-e211-5696-96e9-f2e06a018b34
+		summarizeBy: none
+		sourceColumn: AccountName
+
+	column SalesRep
+		dataType: string
+		lineageTag: c1ace18d-5afa-5065-9892-c53493126743
+		summarizeBy: none
+		sourceColumn: SalesRep
+
+	column Stage
+		dataType: string
+		lineageTag: 837c564a-45ec-533c-900b-120b2058a0d1
+		summarizeBy: none
+		sourceColumn: Stage
+
+	column DealValue
+		dataType: double
+		lineageTag: 835ce140-b6e9-5536-9b00-f454aebcc860
+		summarizeBy: none
+		sourceColumn: DealValue
+
+	column Probability
+		dataType: double
+		lineageTag: 956860de-b6b5-5b39-9248-136f81a63a7f
+		summarizeBy: none
+		sourceColumn: Probability
+
+	column CreatedDate
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: ffe7ce21-a8a2-5b41-8163-2cc89be9ea7c
+		summarizeBy: none
+		sourceColumn: CreatedDate
+
+	column CloseDate
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: 5b6c307d-c7cf-5cb9-acdf-a52404bee0da
+		summarizeBy: none
+		sourceColumn: CloseDate
+
+	partition Opportunities = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "opportunities.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"OpportunityID", Int64.Type}, {"AccountName", type text}, {"SalesRep", type text}, {"Stage", type text}, {"DealValue", type number}, {"Probability", type number}, {"CreatedDate", type date}, {"CloseDate", type date}}, "en-US")
+				in
+				    Typed
